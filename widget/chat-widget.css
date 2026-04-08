@@ -1,0 +1,206 @@
+/* ========================================
+   WIDGET DE CHAT - SKINCARE BOT
+   Copiar este CSS en el theme de Tienda Nube
+   ======================================== */
+
+/* Contenedor principal del widget */
+#skincare-chat-widget {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  z-index: 99999;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+}
+
+/* Botón flotante para abrir el chat */
+#skincare-chat-button {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border: none;
+  cursor: pointer;
+  box-shadow: 0 4px 15px rgba(102, 126, 234, 0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+#skincare-chat-button:hover {
+  transform: scale(1.1);
+  box-shadow: 0 6px 20px rgba(102, 126, 234, 0.5);
+}
+
+#skincare-chat-button svg {
+  width: 28px;
+  height: 28px;
+  fill: white;
+}
+
+/* Ventana del chat */
+#skincare-chat-window {
+  display: none;
+  position: absolute;
+  bottom: 70px;
+  right: 0;
+  width: 360px;
+  height: 500px;
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 5px 40px rgba(0, 0, 0, 0.16);
+  overflow: hidden;
+  flex-direction: column;
+}
+
+#skincare-chat-window.open {
+  display: flex;
+}
+
+/* Header del chat */
+#skincare-chat-header {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 16px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+#skincare-chat-header h3 {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+#skincare-chat-header p {
+  margin: 4px 0 0 0;
+  font-size: 12px;
+  opacity: 0.9;
+}
+
+#skincare-chat-close {
+  background: rgba(255, 255, 255, 0.2);
+  border: none;
+  color: white;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.3s;
+}
+
+#skincare-chat-close:hover {
+  background: rgba(255, 255, 255, 0.3);
+}
+
+/* Área de mensajes */
+#skincare-chat-messages {
+  flex: 1;
+  padding: 16px;
+  overflow-y: auto;
+  background: #f8f9fa;
+}
+
+.skincare-message {
+  max-width: 85%;
+  padding: 12px 16px;
+  border-radius: 16px;
+  margin-bottom: 12px;
+  line-height: 1.5;
+  font-size: 14px;
+}
+
+.skincare-message.bot {
+  background: white;
+  color: #333;
+  border-bottom-left-radius: 4px;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+}
+
+.skincare-message.user {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  margin-left: auto;
+  border-bottom-right-radius: 4px;
+}
+
+.skincare-message.typing {
+  background: white;
+  color: #666;
+  font-style: italic;
+}
+
+/* Input área */
+#skincare-chat-input-area {
+  padding: 12px 16px;
+  background: white;
+  border-top: 1px solid #eee;
+  display: flex;
+  gap: 8px;
+}
+
+#skincare-chat-input {
+  flex: 1;
+  padding: 12px 16px;
+  border: 1px solid #e0e0e0;
+  border-radius: 24px;
+  outline: none;
+  font-size: 14px;
+  transition: border-color 0.3s;
+}
+
+#skincare-chat-input:focus {
+  border-color: #667eea;
+}
+
+#skincare-chat-input::placeholder {
+  color: #999;
+}
+
+#skincare-chat-send {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.2s;
+}
+
+#skincare-chat-send:hover {
+  transform: scale(1.05);
+}
+
+#skincare-chat-send:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+#skincare-chat-send svg {
+  width: 20px;
+  height: 20px;
+  fill: white;
+}
+
+/* Responsive para móviles */
+@media (max-width: 480px) {
+  #skincare-chat-window {
+    width: calc(100vw - 40px);
+    height: calc(100vh - 100px);
+    bottom: 70px;
+    right: -10px;
+  }
+  
+  #skincare-chat-widget {
+    bottom: 10px;
+    right: 10px;
+  }
+}

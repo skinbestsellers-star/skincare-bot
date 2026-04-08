@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "nombre": "Sérum Vitamina C 20%",
+    "precio": 4500,
+    "descripcion": "Sérum antioxidante con vitamina C pura para iluminar y unificar el tono de la piel",
+    "ideal_para": "manchas, piel opaca, prevención de envejecimiento",
+    "ingredientes_clave": "Vitamina C, Ácido Ferúlico, Vitamina E",
+    "url": "/productos/serum-vitamina-c"
+  },
+  {
+    "id": 2,
+    "nombre": "Crema Hidratante Ácido Hialurónico",
+    "precio": 3800,
+    "descripcion": "Hidratación profunda con triple peso molecular de ácido hialurónico",
+    "ideal_para": "piel seca, líneas de expresión, deshidratación",
+    "ingredientes_clave": "Ácido Hialurónico, Ceramidas, Pantenol",
+    "url": "/productos/crema-acido-hialuronico"
+  },
+  {
+    "id": 3,
+    "nombre": "Gel Limpiador Suave",
+    "precio": 2200,
+    "descripcion": "Limpiador facial de pH balanceado que no reseca la piel",
+    "ideal_para": "todo tipo de piel, limpieza diaria, piel sensible",
+    "ingredientes_clave": "Extracto de Centella Asiática, Glicerina, Aloe Vera",
+    "url": "/productos/gel-limpiador"
+  },
+  {
+    "id": 4,
+    "nombre": "Tratamiento Anti-Acné con Niacinamida",
+    "precio": 3200,
+    "descripcion": "Sérum concentrado para controlar el acné y reducir poros",
+    "ideal_para": "acné, poros dilatados, piel grasa, marcas de acné",
+    "ingredientes_clave": "Niacinamida 10%, Zinc, Ácido Salicílico 2%",
+    "url": "/productos/tratamiento-antiacne"
+  },
+  {
+    "id": 5,
+    "nombre": "Protector Solar SPF 50+",
+    "precio": 4200,
+    "descripcion": "Protección solar de amplio espectro, textura ligera y sin residuo blanco",
+    "ideal_para": "protección diaria, prevención de manchas, todo tipo de piel",
+    "ingredientes_clave": "Filtros UVA/UVB, Vitamina E, Niacinamida",
+    "url": "/productos/protector-solar"
+  },
+  {
+    "id": 6,
+    "nombre": "Exfoliante Enzimático",
+    "precio": 2800,
+    "descripcion": "Exfoliante suave con enzimas de papaya para renovar la piel sin irritar",
+    "ideal_para": "piel opaca, textura irregular, piel sensible que no tolera ácidos",
+    "ingredientes_clave": "Enzimas de Papaya, Avena Coloidal, Extracto de Manzanilla",
+    "url": "/productos/exfoliante-enzimatico"
+  },
+  {
+    "id": 7,
+    "nombre": "Contorno de Ojos con Retinol",
+    "precio": 5200,
+    "descripcion": "Tratamiento antiedad específico para el área de los ojos con retinol encapsulado",
+    "ideal_para": "ojeras, bolsas, arrugas finas, patas de gallo",
+    "ingredientes_clave": "Retinol Encapsulado, Péptidos, Cafeína",
+    "url": "/productos/contorno-ojos"
+  },
+  {
+    "id": 8,
+    "nombre": "Mascarilla Calmante de Avena",
+    "precio": 2500,
+    "descripcion": "Mascarilla semanal para calmar y reparar pieles irritadas o sensibilizadas",
+    "ideal_para": "piel sensible, rojeces, irritación, después de procedimientos",
+    "ingredientes_clave": "Avena Coloidal, Alantoína, Bisabolol",
+    "url": "/productos/mascarilla-calmante"
+  }
+]
